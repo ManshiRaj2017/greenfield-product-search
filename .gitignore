@@ -1,0 +1,21 @@
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.parcel-cache/
+
+# Backend
+backend/target/
+
+# IDE
+.classpath
+.project
+.settings/
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.*
